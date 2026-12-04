@@ -7751,9 +7751,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chromatic@npm:18.15.1":
-  version: 18.15.1
-  resolution: "chromatic@npm:18.15.1"
+"chromatic@npm:18.15.6":
+  version: 18.15.6
+  resolution: "chromatic@npm:18.15.6"
   dependencies:
     semver: "npm:^7.3.5"
   peerDependencies:
@@ -7776,7 +7776,7 @@ __metadata:
     chroma: dist/bin.cjs
     chromatic: dist/bin.cjs
     chromatic-cli: dist/bin.cjs
-  checksum: 10/8095ca0d1c7e820349d7b597369a7e8f036faddb5211c1862b77158fc3033f57eaadf7cd1e7ba15fcf9c3d2130b2f91e9ea764bcd3dc87e413650ef0c8e28247
+  checksum: 10/ebb5408a4b4d04418d96e5c75da8cd87fa392d60cba6b4a266c7c257b65b1ff404cd8384f79ae130396799182989e74a354cd2fa529924a33a9a8a46664133b0
   languageName: node
   linkType: hard
 
@@ -17911,7 +17911,7 @@ __metadata:
     arktype: "npm:2.2.10"
     autoprefixer: "npm:10.7.1"
     checkly: "npm:9.5.0"
-    chromatic: "npm:18.15.1"
+    chromatic: "npm:18.15.6"
     dotenv: "npm:17.4.2"
     eslint: "npm:9.39.5"
     eslint-config-next: "npm:16.2.12"
