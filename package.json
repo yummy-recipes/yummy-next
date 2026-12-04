@@ -36,7 +36,7 @@
     "@types/react-dom": "19.3.0",
     "algoliasearch": "5.65.1",
     "arktype": "2.2.10",
-    "autoprefixer": "10.7.0",
+    "autoprefixer": "10.7.1",
     "eslint": "9.39.5",
     "marked": "18.2.1",
     "next": "16.2.12",
