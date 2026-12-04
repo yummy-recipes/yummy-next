@@ -34,7 +34,7 @@
     "@types/node": "24.19.4",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "algoliasearch": "5.65.0",
+    "algoliasearch": "5.65.1",
     "arktype": "2.2.10",
     "autoprefixer": "10.7.0",
     "eslint": "9.39.5",
