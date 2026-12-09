@@ -4593,31 +4593,31 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@statsig/client-core@npm:3.33.8":
-  version: 3.33.8
-  resolution: "@statsig/client-core@npm:3.33.8"
-  checksum: 10/cb5690d81410d166d068988f57f2ce88d11bc109106870273324207f7ca7b17dc062eb893ddb6adca3142509e97c529f921155edbbd327c74645bb842e9a75c1
+"@statsig/client-core@npm:3.33.9":
+  version: 3.33.9
+  resolution: "@statsig/client-core@npm:3.33.9"
+  checksum: 10/5ce6d4de4eb312bddb9f983348025a94446c6daba592c03defccb5a58b0312b5feab99d90288e0fd788eeadbf34a101766d2aa4d4d6133c194864b9b4037b428
   languageName: node
   linkType: hard
 
-"@statsig/js-client@npm:3.33.8":
-  version: 3.33.8
-  resolution: "@statsig/js-client@npm:3.33.8"
+"@statsig/js-client@npm:3.33.9":
+  version: 3.33.9
+  resolution: "@statsig/js-client@npm:3.33.9"
   dependencies:
-    "@statsig/client-core": "npm:3.33.8"
-  checksum: 10/73ecf3a7fab52fa1f48f2bf120a9430836d71c45ce9f3730c945d46119b59cbe74c318e761e1fa7928b60b1254eab0ee32e1967fefe20be01bc1e1fdddd773d5
+    "@statsig/client-core": "npm:3.33.9"
+  checksum: 10/4aea48e862d73662d7cbc3e8b6a7a3ec80caba50d247986cc7cba3bce041f6dfe54a60e3d5f461ace2c363413ea0aca8ac8b63b0376e84e99f859e0f9e8e7e98
   languageName: node
   linkType: hard
 
-"@statsig/react-bindings@npm:3.33.8":
-  version: 3.33.8
-  resolution: "@statsig/react-bindings@npm:3.33.8"
+"@statsig/react-bindings@npm:3.33.9":
+  version: 3.33.9
+  resolution: "@statsig/react-bindings@npm:3.33.9"
   dependencies:
-    "@statsig/client-core": "npm:3.33.8"
-    "@statsig/js-client": "npm:3.33.8"
+    "@statsig/client-core": "npm:3.33.9"
+    "@statsig/js-client": "npm:3.33.9"
   peerDependencies:
     react: ^16.6.3 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10/c22d4752ed9e151b1490b782f7f8e004c30367b4dbcd6eee3eb1d89209fcbc63ef1e1c7e44ca48d65501fa985fe704018dc3d25c7fc606588136e324bc22201a
+  checksum: 10/638f002cfd066c41b2d16c8fefecb923952c205e69e405c2fd813c9686361e1f8f6c64545bf4870996631244f3d28a73e83dfbfec807fcbc25b9762d10c9d7e2
   languageName: node
   linkType: hard
 
@@ -17896,7 +17896,7 @@ __metadata:
     "@prisma/adapter-better-sqlite3": "npm:7.10.1"
     "@prisma/client": "npm:7.10.1"
     "@sentry/nextjs": "npm:10.78.0"
-    "@statsig/react-bindings": "npm:3.33.8"
+    "@statsig/react-bindings": "npm:3.33.9"
     "@storybook/addon-docs": "npm:10.6.8"
     "@storybook/addon-links": "npm:10.6.8"
     "@storybook/addon-onboarding": "npm:10.6.8"
