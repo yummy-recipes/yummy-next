@@ -64,7 +64,7 @@
     "chromatic": "18.19.1",
     "dotenv": "17.4.2",
     "eslint-config-next": "16.5.1",
-    "eslint-config-prettier": "10.1.9",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-storybook": "10.6.10",
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
