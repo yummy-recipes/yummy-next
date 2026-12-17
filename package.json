@@ -39,7 +39,7 @@
     "autoprefixer": "10.7.1",
     "eslint": "9.39.5",
     "marked": "18.4.1",
-    "next": "16.2.12",
+    "next": "16.5.3",
     "postcss": "8.5.35",
     "prisma": "7.10.1",
     "react": "19.3.1",
